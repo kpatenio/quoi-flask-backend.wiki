@@ -10,3 +10,10 @@ We could perhaps parse through the current page's HTML (via JavaScript HTML DOM,
 ### What happens when a definition can't be found AND there's a status 200 OK?
 We could look for a certain element within the HTML code that tells our extension that no definition exists.
 
+### How can we use design patterns like MVC in this project?
+
+### What algorithms and data structures may we use?
+
+### How can we test our code?
+We can use several libraries for JavaScript to test our code. (WIP)
+
