@@ -1,5 +1,3 @@
-# Sources
-
 Images:
 Logo - https://www.maxpixel.net/World-Cup-Punctuation-Marks-Question-Mark-France-1421860
 Licensed under CC0
