@@ -17,3 +17,5 @@ We could look for a certain element within the HTML code that tells our extensio
 ### How can we test our code?
 We can use several libraries for JavaScript to test our code. (WIP)
 
+### What if the user decides to highlight a sentence, or even an entire website?
+This is a bit tricky. Some French words or expressions contain more than one word. For now, all I can think off is to rely on search results from the websites themselves. (So that we do not have to do the work).
