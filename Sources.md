@@ -8,3 +8,6 @@ https://stackoverflow.com/questions/44712495/what-are-the-differences-between-pa
 Context Menu:
 https://developer.chrome.com/extensions/contextMenus
 https://github.com/GoogleChrome/chrome-app-samples/blob/master/samples/context-menu/main.js
+
+Diagrams:
+All diagrams were made using draw.io.
