@@ -8,3 +8,6 @@ This pages contains diagrams for the user interface of QUOI.
 
 ### Navigating from a Word Popup 
 ![](https://github.com/kpatenio/QUOI/blob/master/doc/images/flow2.png)
+
+### Search Bar, Settings, Dictionaries
+![](https://github.com/kpatenio/QUOI/blob/master/doc/images/flow3.png)
