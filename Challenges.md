@@ -19,3 +19,6 @@ We can use several libraries for JavaScript to test our code. (WIP)
 
 ### What if the user decides to highlight a sentence, or even an entire website?
 This is a bit tricky. Some French words or expressions contain more than one word. For now, all I can think off is to rely on search results from the websites themselves. (So that we do not have to do the work).
+
+### What additional features could we add to this extension?
+Typically, features would be discussed between developers and the clients. However, since this a self-developed project, I currently act as both client and developer. I may decide to add, remove, or alter features overtime. 
