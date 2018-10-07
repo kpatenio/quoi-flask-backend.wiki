@@ -22,3 +22,7 @@ This is a bit tricky. Some French words or expressions contain more than one wor
 
 ### What additional features could we add to this extension?
 Typically, features would be discussed between developers and the clients. However, since this a self-developed project, I currently act as both client and developer. I may decide to add, remove, or alter features overtime. 
+
+Some ideas in mind:
+- thesaurus (as an option)
+- pronunciation (as an option)
