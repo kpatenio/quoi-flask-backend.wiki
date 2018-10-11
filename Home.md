@@ -6,6 +6,7 @@ This project is currently a work-in-progress.
 * [Challenges](Challenges)
 * [Diagrams and Flow](Diagrams-and-Flow)
 * [Glossary](Glossary)
+* [License](License)
 * [QUOI de Neuf ? (What's new?)](QUOI-de-neuf-%3F-(What's-New%3F))
 * [Sources](Sources)
 
