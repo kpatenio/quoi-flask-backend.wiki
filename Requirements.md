@@ -35,6 +35,19 @@ As a user, I want to see definitions for my chosen word.
 ##### US.3.2
 As a user, I want to see different definitions and the current dictionaries for a given word.
 
+|Category|Description|
+|--------|-----------|
+|Paricipating Actors|User|
+|Goal|View word definition(s)|
+|Trigger|User wants to find a word's meaning|
+|PreCondition|User has already entered or selected a word to search up its meaning|
+|PostCondition|User views definitions of a word|
+|Flow|1. User inputs word via context menu (highlighting the word) or search bar|
+||2. QUOI popup window displays current definitions of given word|
+|Exceptions| 1. Search results return no definition for the given word|
+|| 1.1 User is notified that no definitions exist (for the current dictionary)
+|Includes||
+
 &nbsp;
 
 ### Use Case 4
