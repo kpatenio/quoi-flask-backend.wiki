@@ -26,6 +26,7 @@ Typically, features would be discussed between developers and the clients. Howev
 Some ideas in mind:
 - thesaurus (as an option)
 - pronunciation (as an option)
+- favourites
 
 ### What about other languages? And English-French?
 Currently, I only have a French-English version in mind. However, if I have the time, I may consider supporting additional languages.
