@@ -29,11 +29,11 @@ As a user, I want to access QUOI using the context menu.
 |Paricipating Actors|User|
 |Goal|Access QUOI|
 |Trigger|User wants to access QUOI|
-|PreCondition|User is using Google Chrome|
+|PreCondition|User is using Google Chrome and has QUOI installed|
 |PostCondition|User has access to QUOI|
-|Flow|1. User right clicks on the screen|
-||2. Context Menu appears on user's screen|
-||3. Icon for QUOI is displayed on the context menu|
+|Flow|1. User right clicks anywhere on the current page|
+||2. Context Menu is displayed|
+||3. Icon for QUOI appears on the context menu|
 ||4. User selects QUOI within the context menu|
 ||5. QUOI popup window appears on the browser toolbar|
 |Exceptions||
