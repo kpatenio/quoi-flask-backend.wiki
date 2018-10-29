@@ -24,6 +24,7 @@ This is a bit tricky. Some French words or expressions contain more than one wor
 Typically, features would be discussed between developers and the clients. However, since this a self-developed project, I currently act as both client and developer. I may decide to add, remove, or alter features over time. 
 
 Some ideas in mind:
+- instructions page
 - thesaurus (as an option)
 - pronunciation (as an option)
 - favourites
