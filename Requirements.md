@@ -2,6 +2,20 @@
 ##### US.1.1
 As a user, I want to access QUOI using the browser toolbar.
 
+|Category|Description|
+|--------|-----------|
+|Paricipating Actors|User|
+|Goal|Access QUOI|
+|Trigger|User wants to access QUOI|
+|PreCondition|User is using Google Chrome and has QUOI installed|
+|PostCondition|User has access to QUOI|
+|Flow|1. User clicks on QUOI icon on browser toolbar|
+||2. QUOI popup window appears on browser toolbar|
+|Exceptions||
+|Includes||
+|Extends||
+|Related Artifacts||
+
 &nbsp;
 
 ### Use Case 2
