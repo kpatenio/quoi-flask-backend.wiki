@@ -6,3 +6,6 @@ To use the extension itself, online connection is not necessary. However, to use
 
 #### Are additional languages supported?
 At the moment, no. I only intend to work on English - French and French - English.
+
+#### What if the dictionary I want to use is not supported (no API available)?
+Users are given the option to add their own notes and examples. Sadly, if your preferred dictionary does not currently have an available API, then QUOI will not be able to provide definitions from that dictionary.
