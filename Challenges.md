@@ -4,11 +4,19 @@ This project will not come without its challenges. This page will contain possib
 ### How do we access pages?
 We can use JavaScript to access pages (via HTTP protocol commands) with functions like fetch(). 
 
+**UPDATE:** we cannot do this due to **CORS**, which is also known as **Cross-Origin Resource Sharing**. In short, we cannot simply parse through a website's html with a simple HTTP request. This alone would cause a lot of security issues if we could! There are several workarounds, but they too have their own security-related issues. The best way to overcome this is to use an **API** that allows us access to certain functionality of a website, for example.
+
+For more information on CORS, read [Mozilla's documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) on it. 
+
 ### How do we get definitions from a page?
 We could perhaps parse through the current page's HTML (via JavaScript HTML DOM, JQuery, etc.) and find the information we need.
 
+**UPDATE:** see above question.
+
 ### What happens when a definition can't be found AND there's a status 200 OK?
 We could look for a certain element within the HTML code that tells our extension that no definition exists.
+
+**UPDATE:** see above question. Depends on how API deals with something undefined.
 
 ### How can we use design patterns like MVC in this project?
 
