@@ -8,15 +8,24 @@ We can use JavaScript to access pages (via HTTP protocol commands) with function
 
 For more information on CORS, read [Mozilla's documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) on it. 
 
+### What are some APIs that we could use?
+This is a bit of a challenge. I am ideally looking for APIs that are free. Some are not easy to gain access to (cannot easily get an API key) even though they are free. I am still in the search for more *French* dictionary APIs (English dictionary APIs are a lot easier to find). I am currently looking at:
+- globse: cannot get API key for some reason
+- Google Cloud Translation API: not free - only a free trial available
+- Collins (Benedict) API: no response from Collins yet if I can have an API key
+- Yandex API
+- Pons
+- FreeDict
+
 ### How do we get definitions from a page?
 We could perhaps parse through the current page's HTML (via JavaScript HTML DOM, JQuery, etc.) and find the information we need.
 
-**UPDATE:** see above question.
+**UPDATE:** see above questions.
 
 ### What happens when a definition can't be found AND there's a status 200 OK?
 We could look for a certain element within the HTML code that tells our extension that no definition exists.
 
-**UPDATE:** see above question. Depends on how API deals with something undefined.
+**UPDATE:** see above questions. Depends on how API deals with something undefined.
 
 ### How can we use design patterns like MVC in this project?
 
