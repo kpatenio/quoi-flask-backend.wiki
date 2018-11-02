@@ -4,7 +4,7 @@ This project will not come without its challenges. This page will contain possib
 ### How do we access pages?
 We can use JavaScript to access pages (via HTTP protocol commands) with functions like fetch(). 
 
-**UPDATE:** we cannot do this due to **CORS**, which is also known as **Cross-Origin Resource Sharing**. In short, we cannot simply parse through a website's html with a simple HTTP request. This alone would cause a lot of security issues if we could! There are several workarounds, but they too have their own security-related issues. The best way to overcome this is to use an **API** that allows us access to certain functionality of a website, for example.
+**UPDATE:** we cannot do this due to **CORS**, which is also known as **Cross-Origin Resource Sharing**. In short, we cannot simply parse through a website's html with a simple HTTP request. This alone would cause a lot of security issues if we could! There are several workarounds - such as using a proxy, but they too have their own security-related issues. The best way to overcome this is to use an **API** that allows us access to certain functionality of a website, for example.
 
 For more information on CORS, read [Mozilla's documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) on it. 
 
