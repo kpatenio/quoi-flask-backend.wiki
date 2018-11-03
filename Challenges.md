@@ -10,7 +10,7 @@ For more information on CORS, read [Mozilla's documentation](https://developer.m
 
 ### What are some APIs that we could use?
 This is a bit of a challenge. I am ideally looking for APIs that are free. Some are not easy to gain access to (cannot easily get an API key) even though they are free. I am still in the search for more *French* dictionary APIs (English dictionary APIs are a lot easier to find). I am currently looking at:
-- globse: cannot get API key for some reason
+- glosbe: cannot get API key for some reason
 - Google Cloud Translation API: not free - only a free trial available
 - Collins (Benedict) API: no response from Collins yet if I can have an API key
 - Yandex API
