@@ -28,11 +28,31 @@ We could look for a certain element within the HTML code that tells our extensio
 **UPDATE:** see above questions. Depends on how API deals with something undefined.
 
 ### How can we use design patterns like MVC in this project?
+- view controllers for page appearance or modals or dialogs
+- models for users, page, etc.
+- views for html for a page, etc.
 
 ### What algorithms and data structures may we use?
 
 ### How can we test our code?
-We can use several libraries for JavaScript to test our code. (WIP)
+We can use several libraries for JavaScript to test our code.
+Some ideas for tests:
+- sinon (spies, stubs, mocks, mock servers)
+- mocha (testing framework with suites - **test runner** that has multiple interfaces like tdd, bdd, and expects) + sinon + chai
+- jasmine (very light weight and mininalistic with simpler spies and assertions; similar suites syntax to mocha)
+- chai (bdd/tdd **assertion** library with choice of should, expect, or assert)
+- intern (javascript testing framework that also uses tdd/bdd styles like mocha. Might be better than jest? can do in-browser - for multiple browsers in fact - testing. also does code coverage and integration with stuff like jenkins. also has functional tests)
+- enzyme? (testing utility for components + designed for react - simulate DOM and react DOM; good for shallow renders)
+- jest? (compatible with enzyme + designed for react; possibly compatible with chai, mocha, sinon, enzyme combination)
+
+Might consider using integration tests one day as well!
+
+Very good links:
+- [mocha vs jasmine](https://www.codementor.io/codementorteam/javascript-testing-framework-comparison-jasmine-vs-mocha-8s9k27za3)
+- [jest vs enzyme](https://stackoverflow.com/questions/42616576/what-is-the-difference-between-jest-and-enzyme)
+- [medium article about the different frameworks](https://medium.com/@leannezhang/clarifying-different-testing-tools-chai-mocha-enzyme-jest-d7a561f01857)
+- [jest documentation](https://jestjs.io/docs/en/using-matchers)
+- [intern vs some other testing tools like jest](https://theintern.io/)
 
 ### What if the user decides to highlight a sentence or even an entire website?
 This is a bit tricky. Some French words or expressions contain more than one word. For now, all I can think off is to rely on search results from the websites themselves. (So that we do not have to do the work).
