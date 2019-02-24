@@ -53,6 +53,8 @@ Very good links:
 - [medium article about the different frameworks](https://medium.com/@leannezhang/clarifying-different-testing-tools-chai-mocha-enzyme-jest-d7a561f01857)
 - [jest documentation](https://jestjs.io/docs/en/using-matchers)
 - [intern vs some other testing tools like jest](https://theintern.io/)
+- [jest vs mocha](https://blog.usejournal.com/jest-vs-mocha-whats-the-difference-235df75ffdf3)
+- [more information about intern](https://www.sitepen.com/blog/getting-started-with-intern-4/)
 
 ### What if the user decides to highlight a sentence or even an entire website?
 This is a bit tricky. Some French words or expressions contain more than one word. For now, all I can think off is to rely on search results from the websites themselves. (So that we do not have to do the work).
