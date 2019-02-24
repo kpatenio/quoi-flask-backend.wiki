@@ -57,6 +57,7 @@ Very good links:
 - [more information about intern](https://www.sitepen.com/blog/getting-started-with-intern-4/)
 - [unit vs integration vs functional vs acceptance tests explained by SO](https://stackoverflow.com/questions/4904096/whats-the-difference-between-unit-functional-acceptance-and-integration-test)
 - [the best explanation of unit vs integration vs functional tests](https://www.softwaretestinghelp.com/the-difference-between-unit-integration-and-functional-testing/)
+- [medium article about what library/framework to use for which kind of test](https://medium.com/welldone-software/an-overview-of-javascript-testing-in-2018-f68950900bc3)
 
 ### What if the user decides to highlight a sentence or even an entire website?
 This is a bit tricky. Some French words or expressions contain more than one word. For now, all I can think off is to rely on search results from the websites themselves. (So that we do not have to do the work).
