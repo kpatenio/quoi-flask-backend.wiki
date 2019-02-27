@@ -59,8 +59,13 @@ Very good links:
 - [the best explanation of unit vs integration vs functional tests](https://www.softwaretestinghelp.com/the-difference-between-unit-integration-and-functional-testing/)
 - [medium article about what library/framework to use for which kind of test](https://medium.com/welldone-software/an-overview-of-javascript-testing-in-2018-f68950900bc3)
 
+I've given it some thought, and I'm thinking that maybe I should keep things more lightweight. No need for intern - a simple combination of mocha, chai, and sinon is a pretty good start. I will need to do more research on stuff like enzyme and Jest. Jest may possibly be a decent option too. 
+
+### Possibly useful links for the future?
+- [defining object prototypes - es5 vs es6](https://scotch.io/tutorials/demystifying-es6-classes-and-prototypal-inheritance)
+
 ### Could we possibly use another UI framework other than React?
-Perhaps. One advantage of using React is that I can gain more experience with it. But I am also open to using other frameworks such as jQuery (a bit old school, but gets the job done) and vue.js. 
+Perhaps. One advantage of using React is that I can gain more experience with it. But I am also open to using other frameworks like Vue or libraries such as jQuery (a bit old school, but gets the job done) and vue.js. 
 
 ### What if the user decides to highlight a sentence or even an entire website?
 This is a bit tricky. Some French words or expressions contain more than one word. For now, all I can think off is to rely on search results from the websites themselves. (So that we do not have to do the work).
