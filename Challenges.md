@@ -1,3 +1,6 @@
+
+# Idea TODO - French Friend, looks for more. Django?
+
 # Challenges to Face
 This project will not come without its challenges. This page will contain possible constraints that may be encountered during development. If there are potential solutions to these problems, they will be listed below.
 
