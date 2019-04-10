@@ -68,7 +68,7 @@ I've given it some thought, and I'm thinking that maybe I should keep things mor
 - [defining object prototypes - es5 vs es6](https://scotch.io/tutorials/demystifying-es6-classes-and-prototypal-inheritance)
 
 ### Could we possibly use another UI framework other than React?
-Perhaps. One advantage of using React is that I can gain more experience with it. But I am also open to using other frameworks like Vue or libraries such as jQuery (a bit old school, but gets the job done) and vue.js. Maybe we could also use Typescript or flow as well.
+Perhaps. One advantage of using React is that I can gain more experience with it. But I am also open to using other frameworks like Vue or libraries such as jQuery (a bit old school, but gets the job done) and vue.js. Maybe we could also use Typescript or flow as well. Maybe Django?
 
 ### What if the user decides to highlight a sentence or even an entire website?
 This is a bit tricky. Some French words or expressions contain more than one word. For now, all I can think off is to rely on search results from the websites themselves. (So that we do not have to do the work).
