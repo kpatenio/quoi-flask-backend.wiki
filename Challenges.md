@@ -22,7 +22,7 @@ Currently still WIP. Some patterns to consider:
 ### Programming languages, libraries, frameworks, databases, CI/CD?
 These are what's planned so far:
 - Programming language: Typescript
-- UI: Bootstrap (or other compatible libraries)
+- UI: Bootstrap (or other compatible libraries), sass
 - CI/CD: Travis CI
 - Testing: Jest
 
