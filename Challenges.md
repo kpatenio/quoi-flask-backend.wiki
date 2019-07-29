@@ -29,7 +29,7 @@ These are what's planned so far:
 Other considerations:
 - Sinon + Mocha/Jasmine + Chai + Enzyme/React Test Renderer -- if not using jest
 - Cypress.io for integration testing
-- React
+- React (try [this](https://engineering.musefind.com/how-to-build-a-chrome-extension-with-react-js-e2bae31747fc))
 
 Very good links (testing):
 - [mocha vs jasmine](https://www.codementor.io/codementorteam/javascript-testing-framework-comparison-jasmine-vs-mocha-8s9k27za3)
