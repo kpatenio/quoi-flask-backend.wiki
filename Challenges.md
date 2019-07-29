@@ -22,7 +22,7 @@ Currently still WIP. Some patterns to consider:
 ### Programming languages, libraries, frameworks, databases, CI/CD?
 These are what's planned so far:
 - Programming language: Typescript
-- UI: Vue + Vue libraries. Ex. vue + bootstrap
+- UI: Bootstrap (or other compatible libraries)
 - CI/CD: Travis CI
 - Testing: Jest
 
@@ -30,6 +30,7 @@ Other considerations:
 - Sinon + Mocha/Jasmine + Chai + Enzyme/React Test Renderer -- if not using jest
 - Cypress.io for integration testing
 - React (try [this](https://engineering.musefind.com/how-to-build-a-chrome-extension-with-react-js-e2bae31747fc))
+- Vue
 
 Very good links (testing):
 - [mocha vs jasmine](https://www.codementor.io/codementorteam/javascript-testing-framework-comparison-jasmine-vs-mocha-8s9k27za3)
