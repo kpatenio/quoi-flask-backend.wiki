@@ -1,4 +1,10 @@
-This page will contain possible constraints that may be encountered during development. If there are potential solutions to these problems, they will be listed below.
+## Cross-Origin Resource Sharing (CORS)
+Back when QUOI was intended to be a Chrome extension, the plan was to make QUOI parse through an English-French dictionary site and read it's HTML. The concept of [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS), to me at the time, was completely unheard of. It was then when I made that discovery that I decided to rely on an API.
+
+In the context of using Flask and React, CORS warnings were still encountered. Fortunately, `flask-CORS` allows the Flask backend and React frontend to communicate with each other.
+
+## APIs
+I hoped to use Google Cloud Platform's translation API, but there was a required fee during the initial stages of QUOI. Alternatives needed to be considered, and I found the [Collins Dictionary API](https://www.collinsdictionary.com/api/) to be the best option. As of August 16, 2019, it appears that GCP [no longer has a required fee](https://cloud.google.com/translate/pricing) for its translation services, assuming that there is low usage. At the moment, QUOI will only use the Collins API - GCP translate or other APIs may be considered in future releases.
 
 ### How do we access French terms and definitions?
 Due to [Cross-Origin Resource Sharing (CORS)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS), we cannot parse through an online French dictionary site's HTML using an HTTP request. The best workaround is to use an **API** to find word definitions.
