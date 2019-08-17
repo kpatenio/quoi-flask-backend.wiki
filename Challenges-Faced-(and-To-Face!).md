@@ -18,10 +18,15 @@ Currently WIP. Some patterns to consider:
 - [Proxy](https://refactoring.guru/design-patterns/proxy)
 - [Other patterns](https://refactoring.guru/design-patterns/catalog)
 
-## Additional Features
-Some ideas in mind:
-- favourites
-- recently viewed
+## Features
+Planned features:
+- English-French and French-English toggle
+- Search bar
+- Recently viewed terms
+- Favourites
+- Personal notes
+
+Other ideas in mind:
 - user accounts (requires a db)
 - toggle dictionaries (if additional APIs used)
 - translation (if GCP used)
